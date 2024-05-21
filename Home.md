@@ -10,7 +10,7 @@ Generador-de-Collages-de image and sound
 **Proyecto para la creación de un collage de imagen y sonido asignado de acuerdo al estado anímico demostrado en imagen, con el objetivo de mejorar la experiencia en la respuesta de la IA.**
 
 ## REPOSITORIOS ANTERIORES
-💻 ["[ISPC---PP1---Grupo-10]"](https://github.com/ClaudiaMetz/ISPC---PP1---Grupo-10.git)
+💻 ["ISPC---PP1---Grupo-10"](https://github.com/ClaudiaMetz/ISPC---PP1---Grupo-10.git)
 
 💻 ["Generador-de-Collages-Personalizados---Grupo10---ISPC---TSCDIA"](https://github.com/ClaudiaMetz/Generador-de-Collages-Personalizados---Grupo10---ISPC---TSCDIA.git)
 
