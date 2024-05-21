@@ -1,0 +1,32 @@
+Welcome to the Generador-de-Collages-de image and sound---Grupo10---ISPC---TSCDIA wiki!
+<h1 align="center">
+Generador-de-Collages-de image and sound 
+<h1>
+<p align="center">
+  <img src="https://github.com/ClaudiaMetz/ISPC---PP1---Grupo-10/blob/main/CD.png" width="100%" title="Intro Card" alt="Intro Card">
+</p>
+
+## Producto💻 
+**Proyecto para la creación de un collage de imagen y sonido asignado de acuerdo al estado anímico demostrado en imagen, con el objetivo de mejorar la experiencia en la respuesta de la IA.**
+
+## REPOSITORIOS ANTERIORES
+💻 ["[ISPC---PP1---Grupo-10]"](https://github.com/ClaudiaMetz/ISPC---PP1---Grupo-10.git)
+
+💻 ["Generador-de-Collages-Personalizados---Grupo10---ISPC---TSCDIA"](https://github.com/ClaudiaMetz/Generador-de-Collages-Personalizados---Grupo10---ISPC---TSCDIA.git)
+
+## 🛠 Developer Team
+
+
+* [Hilgemberg Maria Sol](https://github.com/)
+* [Soria Julio Ezequiel](https://github.com/)
+* [Bustos Jonathan](https://github.com/)
+* [Metz Claudia](https://github.com/)
+* [Muñoz Mariel](https://github.com/)
+* [Meier Ivan Didier](https://github.com/)
+* [Quiroga Horacio Eduardo](https://github.com/horacioequiroga)
+
+
+
+## **Links rápidos**
+* [DOCUMENTO IEEE830](https://d) (en Drive)
+* [Drive](https://) (diagramas, documentos, material compartido por el equipo y complementario)
