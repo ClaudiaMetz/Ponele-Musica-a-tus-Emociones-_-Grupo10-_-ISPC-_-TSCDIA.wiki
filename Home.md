@@ -1,6 +1,6 @@
 Welcome to the Ponele Música a Tus Emociones---Grupo10---ISPC---TSCDIA wiki!
 <h1 align="center">
-Generador-de-Collages-de image and sound 
+Ponele Música a Tus Emociones
 <h1>
 <p align="center">
   <img src="https://github.com/ClaudiaMetz/ISPC---PP1---Grupo-10/blob/main/CD.png" width="100%" title="Intro Card" alt="Intro Card">
