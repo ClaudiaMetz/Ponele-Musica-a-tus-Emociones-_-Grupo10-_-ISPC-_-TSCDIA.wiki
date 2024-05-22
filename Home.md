@@ -1,4 +1,4 @@
-Welcome to the Generador-de-Collages-de image and sound---Grupo10---ISPC---TSCDIA wiki!
+Welcome to the Ponele Música a Tus Emociones---Grupo10---ISPC---TSCDIA wiki!
 <h1 align="center">
 Generador-de-Collages-de image and sound 
 <h1>
