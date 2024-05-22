@@ -29,6 +29,6 @@ Ponele Música a Tus Emociones
 
 ## **Links rápidos**
 * [DOCUMENTO IEEE830](https://d) (en Drive)
-* [Drive](https://) (diagramas, documentos, material compartido por el equipo y complementario)
+* [Drive](https://drive.google.com/drive/u/0/folders/1Hrk0ppvk2kkXN4v_Opg53Fu1cHOHxtAc) (diagramas, documentos, material compartido por el equipo y complementario)
 * [Colab](https://colab.research.google.com/drive/1UEHxcpD5Ae0VIKcCWcfh_m8OJYbogiFv?usp=sharing)
 * [Github](https://github.com/ClaudiaMetz/Generador-de-Collages-Personalizados---Grupo10---ISPC---TSCDIA/wiki/Sprints-%E2%80%90-Ceremonias)
