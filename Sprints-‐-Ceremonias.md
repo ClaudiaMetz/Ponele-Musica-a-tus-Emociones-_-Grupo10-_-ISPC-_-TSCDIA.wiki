@@ -24,13 +24,19 @@
 ![image](https://github.com/ClaudiaMetz/Ponele-Musica-a-tus-Emociones-_-Grupo10-_-ISPC-_-TSCDIA/assets/137354965/69f33b9f-5420-4d7d-8352-10291cf080f9)
 !-- 
 
-<!--  
+<!-- 
 ## Jueves 16 de mayo 
 * Se realiza busqueda del dataset de canciones y de imágenes con emociones. 
-* Se realiza el armado de storytellin, wiki y readme
-* Se revisan avances del proyecto en conjunto 
+* Se realiza el armado de storytellin, wiki y readme.
+* Se revisan avances del proyecto en conjunto.
 
-![image](https://github.com/ClaudiaMetz/Ponele-Musica-a-tus-Emociones-_-Grupo10-_-ISPC-_-TSCDIA/assets/137354965/bd0590ad-39a4-4d44-9e38-c017e78e10f2)-->
+![Captura de pantalla](url)
+![image](https://github.com/ClaudiaMetz/Ponele-Musica-a-tus-Emociones-_-Grupo10-_-ISPC-_-TSCDIA/assets/137354965/01d4faed-87f4-4fab-b52d-d7a224061a87)
+
+-->
+
+
+
 
 
 
