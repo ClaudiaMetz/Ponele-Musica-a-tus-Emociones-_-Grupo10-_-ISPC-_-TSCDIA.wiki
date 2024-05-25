@@ -41,6 +41,9 @@
 
 ![image](https://github.com/ClaudiaMetz/Ponele-Musica-a-tus-Emociones-_-Grupo10-_-ISPC-_-TSCDIA/assets/137354965/48af426d-7bcf-4092-bf7d-a31f7eadf50f)
 
+![image](https://github.com/ClaudiaMetz/Ponele-Musica-a-tus-Emociones-_-Grupo10-_-ISPC-_-TSCDIA/assets/137354965/fcb42953-65ef-462d-b35c-ff181e928ee8)
+
+
 
 
 
