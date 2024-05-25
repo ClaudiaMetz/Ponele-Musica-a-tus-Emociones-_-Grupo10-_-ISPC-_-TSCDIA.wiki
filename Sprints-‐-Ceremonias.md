@@ -27,10 +27,21 @@
 
 ## Jueves 16 de mayo 
 * Se realiza busqueda del dataset de canciones y de imágenes con emociones. 
-* Se realiza el armado de storytellin, wiki y readme.
+* Se realiza el armado de storytellin, wiki y raedme.
 * Se revisan avances del proyecto en conjunto.
 
 ![image](https://github.com/ClaudiaMetz/Ponele-Musica-a-tus-Emociones-_-Grupo10-_-ISPC-_-TSCDIA/assets/137354965/836d2f70-f174-40a9-96cf-659e6c761b55)
+
+ 
+## Sábado 18 de mayo 
+* Un compañero nos enseña como utilizar y cargar información en wiki 
+* Se crea un drive para mejor comunicación y administración del equipo.
+* Se elabora el nombre del nuevo proyecto, nueva presentación y renombramiento del raedme 
+
+
+![image](https://github.com/ClaudiaMetz/Ponele-Musica-a-tus-Emociones-_-Grupo10-_-ISPC-_-TSCDIA/assets/137354965/48af426d-7bcf-4092-bf7d-a31f7eadf50f)
+
+
 
 
 
