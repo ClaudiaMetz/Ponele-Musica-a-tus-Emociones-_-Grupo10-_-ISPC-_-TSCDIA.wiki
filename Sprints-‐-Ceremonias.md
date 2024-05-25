@@ -44,6 +44,13 @@
 ![image](https://github.com/ClaudiaMetz/Ponele-Musica-a-tus-Emociones-_-Grupo10-_-ISPC-_-TSCDIA/assets/137354965/fcb42953-65ef-462d-b35c-ff181e928ee8)
 
 
+## Jueves 23 de mayo 
+* Se define realizar elaboración de graficas del dataset.
+* Ejecución de modelos en colab.
+* Se realizan modificación de caratulas y elaboración de Gantt. 
+
+![image](https://github.com/ClaudiaMetz/Ponele-Musica-a-tus-Emociones-_-Grupo10-_-ISPC-_-TSCDIA/assets/137354965/4183aab4-bb19-4f12-977c-25d6e5db8822)
+
 
 
 
