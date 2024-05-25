@@ -22,8 +22,9 @@
 
 
 ![image](https://github.com/ClaudiaMetz/Ponele-Musica-a-tus-Emociones-_-Grupo10-_-ISPC-_-TSCDIA/assets/137354965/69f33b9f-5420-4d7d-8352-10291cf080f9)
+!-- 
 
-<!-- 
+<!--  
 ## Jueves 16 de mayo 
 * Se realiza busqueda del dataset de canciones y de imágenes con emociones. 
 * Se realiza el armado de storytellin, wiki y readme
