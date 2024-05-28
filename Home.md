@@ -32,4 +32,5 @@ Ponele Música a Tus Emociones
 * [DATASET](https://)
 * [Drive](https://drive.google.com/drive/u/0/folders/1Hrk0ppvk2kkXN4v_Opg53Fu1cHOHxtAc) (diagramas, documentos, material compartido por el equipo y complementario)
 * [Colab](https://colab.research.google.com/drive/1UEHxcpD5Ae0VIKcCWcfh_m8OJYbogiFv?usp=sharing)
+* [Colab2](https://colab.research.google.com/drive/1sBUoxynUD6sMLKzoyhbx87a5L5go1IF7)
 * [Github](https://github.com/ClaudiaMetz/Generador-de-Collages-Personalizados---Grupo10---ISPC---TSCDIA/wiki/Sprints-%E2%80%90-Ceremonias)
