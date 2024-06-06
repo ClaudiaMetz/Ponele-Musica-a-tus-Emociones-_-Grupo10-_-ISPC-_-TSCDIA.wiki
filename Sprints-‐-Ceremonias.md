@@ -52,6 +52,16 @@
 ![image](https://github.com/ClaudiaMetz/Ponele-Musica-a-tus-Emociones-_-Grupo10-_-ISPC-_-TSCDIA/assets/137354965/4183aab4-bb19-4f12-977c-25d6e5db8822)
 
 
+## Sábado 25/05
+* Se sube información a GitHub.
+* Se analiza avances del proyecto.
+* Se asignan nuevas tareas.
+
+![image](https://github.com/ClaudiaMetz/Ponele-Musica-a-tus-Emociones-_-Grupo10-_-ISPC-_-TSCDIA/assets/137354965/cd0177df-6eb3-422a-a1fa-221086af2abe)
+
+
+
+
 
 
 
