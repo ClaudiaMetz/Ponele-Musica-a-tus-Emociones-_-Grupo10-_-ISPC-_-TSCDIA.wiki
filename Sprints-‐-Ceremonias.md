@@ -83,6 +83,13 @@
 ![image](https://github.com/ClaudiaMetz/Ponele-Musica-a-tus-Emociones-_-Grupo10-_-ISPC-_-TSCDIA/assets/137354965/52c2dfa0-9652-4e0d-89db-cf5cc69bfd7f)
 
 
+## Jueves 06/06
+* Se analizan las issues cargadas y las que faltan subir. 
+* Se organiza orden de presentación y lo que cada participante expondrá. 
+* Se determina como enumerar en un listado los algoritmos que se usaron en el proyecto. 
+
+![image](https://github.com/ClaudiaMetz/Ponele-Musica-a-tus-Emociones-_-Grupo10-_-ISPC-_-TSCDIA/assets/137354965/94bcb715-f200-48d7-9716-63543239e4ff)
+
 
 
 
