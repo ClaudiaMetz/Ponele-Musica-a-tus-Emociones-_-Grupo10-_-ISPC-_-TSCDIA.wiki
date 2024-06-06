@@ -68,6 +68,20 @@
 ![image](https://github.com/ClaudiaMetz/Ponele-Musica-a-tus-Emociones-_-Grupo10-_-ISPC-_-TSCDIA/assets/137354965/444369c7-1e5a-4ea7-a9ec-f957f663fded)
 
 
+## SABADO 01/06 
+* Se analizan los avances del proyecto.
+* Se termina de configurar el front.
+* Se sube mas información a GitHub y se arman grupos de a dos / tres integrantes para trabajar en lo que falta del proyecto.
+
+
+## Martes 04/06
+* Se define como grupo que día presentar el proyecto. 
+* Se completa la memoria y las tareas en canvas 
+* Se suben datos a GitHub
+
+
+![image](https://github.com/ClaudiaMetz/Ponele-Musica-a-tus-Emociones-_-Grupo10-_-ISPC-_-TSCDIA/assets/137354965/52c2dfa0-9652-4e0d-89db-cf5cc69bfd7f)
+
 
 
 
