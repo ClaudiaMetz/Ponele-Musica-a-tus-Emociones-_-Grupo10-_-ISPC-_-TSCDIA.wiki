@@ -60,6 +60,14 @@
 ![image](https://github.com/ClaudiaMetz/Ponele-Musica-a-tus-Emociones-_-Grupo10-_-ISPC-_-TSCDIA/assets/137354965/cd0177df-6eb3-422a-a1fa-221086af2abe)
 
 
+## Jueves 30/5
+* Se descarga el proyecto completo
+* Se comparten los colab con la historia, se convierte el texto de la predicción a mp3 y se descarga en un drive.
+* Se ven temas relacionados a clases, exámenes, certificados a presentar para estar al día en la cursada.
+
+![image](https://github.com/ClaudiaMetz/Ponele-Musica-a-tus-Emociones-_-Grupo10-_-ISPC-_-TSCDIA/assets/137354965/444369c7-1e5a-4ea7-a9ec-f957f663fded)
+
+
 
 
 
