@@ -91,6 +91,14 @@
 ![image](https://github.com/ClaudiaMetz/Ponele-Musica-a-tus-Emociones-_-Grupo10-_-ISPC-_-TSCDIA/assets/137354965/94bcb715-f200-48d7-9716-63543239e4ff)
 
 
+## Sábado 08/06  
+* Se evalúan los avances del proyecto 
+* Se organiza el armado del video de presentación.
+* Se distribuyen los temas que cada uno de los participantes dará en la presentación final 
+
+![Captura de pantalla](url)
+![image](https://github.com/ClaudiaMetz/Ponele-Musica-a-tus-Emociones-_-Grupo10-_-ISPC-_-TSCDIA/assets/137354965/964b0fbd-d177-4d3e-801e-3e233311d14f)
+
 
 
 
