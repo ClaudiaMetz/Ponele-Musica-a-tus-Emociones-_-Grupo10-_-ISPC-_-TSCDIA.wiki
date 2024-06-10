@@ -100,6 +100,14 @@
 ![image](https://github.com/ClaudiaMetz/Ponele-Musica-a-tus-Emociones-_-Grupo10-_-ISPC-_-TSCDIA/assets/137354965/964b0fbd-d177-4d3e-801e-3e233311d14f)
 
 
+## Domingo 09/06
+* Nos reunimos con el equipo para perfeccionar los detalles finales antes de la presentación de proyecto.
+* Realizamos algunas mejoras en la presentación y la estética 
+
+
+![Captura de pantalla](url)
+![image](https://github.com/ClaudiaMetz/Ponele-Musica-a-tus-Emociones-_-Grupo10-_-ISPC-_-TSCDIA/assets/137354965/63b5c65d-966a-47b3-9104-34dde0a1f116)
+
 
 
 
